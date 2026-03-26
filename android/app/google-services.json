@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "307140292078",
+    "project_id": "roombookingapp-9adf9",
+    "storage_bucket": "roombookingapp-9adf9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307140292078:android:276a24eee6632e5f8eb2ff",
+        "android_client_info": {
+          "package_name": "com.example.room_booking_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRGu6MWYbqr6jeeoXE0XmkwhDveO2PLik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

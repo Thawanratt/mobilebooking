@@ -1,0 +1,56 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "roombookingapp-9adf9",
+          "appId": "1:307140292078:android:276a24eee6632e5f8eb2ff",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "roombookingapp-9adf9",
+          "appId": "1:307140292078:ios:a9f165be371c9de68eb2ff",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "roombookingapp-9adf9",
+          "appId": "1:307140292078:ios:a9f165be371c9de68eb2ff",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "default": {
+          "fileOutput": "lib/firebase_options.dart",
+          "projectId": "roombookingapp-9adf9",
+          "configurations": {
+            "android": "1:307140292078:android:276a24eee6632e5f8eb2ff",
+            "ios": "1:307140292078:ios:a9f165be371c9de68eb2ff",
+            "macos": "1:307140292078:ios:a9f165be371c9de68eb2ff",
+            "web": "1:307140292078:web:ef5f7b538462034d8eb2ff",
+            "windows": "1:307140292078:web:a8a1a74a347461568eb2ff"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
